@@ -12,6 +12,10 @@ Esta página reúne la información de la beta antes de su distribución. La des
 
 ![Gestión de energía con varias paletas y datos simulados](mfd-gestion-de-energia.gif)
 
+**Los nueve MFD en color RSI** recorren todas las pantallas de cabina, con el modelo 3D de la F7A en Escudos y Estado propio. Las lecturas son simuladas.
+
+![Los nueve MFD en color RSI con la F7A en 3D](mfd-rsi-f7a.gif)
+
 **Hybrid Companion en Android** recorre sus once pestañas y abre una ficha de Contratos. Valores, eventos y nombres de ejemplo son simulados.
 
 ![Hybrid Companion en la tablet con datos simulados](hybrid-companion-tablet.gif)
