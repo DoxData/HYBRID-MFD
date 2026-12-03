@@ -1,6 +1,6 @@
 # HYBRID MFD
 
-# ◈ PRÓXIMAMENTE ◈
+#                                                                                                          ◈ PRÓXIMAMENTE ◈
 
 HYBRID MFD es una aplicación comunitaria para Star Citizen. El Companion de Windows reúne datos de la nave y del personaje. La aplicación Android añade pantallas MFD táctiles y un mando Bluetooth asignable en el juego.
 
