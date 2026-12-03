@@ -47,4 +47,8 @@ Exporta tu perfil de controles antes de cambiar de equipo o probar una actualiza
 
 Si hay una APK más nueva, Android comprobará su identidad y su firma y pedirá confirmación. La opción **Conexión → Actualizar APK** está en la tablet. Para conservar los datos, instala la actualización sobre HYBRID con la misma firma. Los cambios de interfaz servidos por el EXE llegan por Wi-Fi.
 
-**Aviso de Windows.** El ejecutable de prueba carece de firma Authenticode. Microsoft Defender SmartScreen puede mostrar un aviso de aplicación desconocida al abrir un EXE descargado. [Cómo funciona SmartScreen](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
+## Aviso de Windows
+
+### El ejecutable de prueba carece de firma Authenticode. Microsoft Defender SmartScreen puede mostrar un aviso de aplicación desconocida al abrir un EXE descargado.
+
+[Cómo funciona SmartScreen](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
