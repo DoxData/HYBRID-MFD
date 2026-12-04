@@ -29,7 +29,7 @@ Esta página reúne la información de la beta antes de su distribución. La des
 
 ## Hasta cuatro pantallas por Wi-Fi
 
-1. En Windows, abre **Ajustes → Enlace**, selecciona la IP privada del PC y pulsa **Iniciar enlace**.
+1. En Windows, abre **Ajustes → Enlace**, selecciona la IP del PC y pulsa **Iniciar enlace**.
 2. Conecta la tablet a la misma red. Introduce en la APK la dirección que aparece en Windows y su código temporal. Puedes dar un nombre a la pantalla.
 3. Usa **Vincular tablet** para generar un código independiente para cada pantalla auxiliar. **Ajustes → Tablets** lista hasta cuatro dispositivos y permite quitar uno individualmente.
 
